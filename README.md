@@ -122,7 +122,7 @@ The AI API key is stored as an encrypted Cloudflare Worker secret rather than ex
 
 ## Current Project Status
 
-**Development stage: Active Prototype**
+Development stage: Active Prototype
 
 | Component | Status |
 |---|---|
