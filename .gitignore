@@ -1,0 +1,26 @@
+# Environment variables and secrets
+.env
+.env.*
+.dev.vars
+
+# Dependencies
+node_modules/
+
+# Cloudflare local files
+.wrangler/
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
